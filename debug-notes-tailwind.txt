@@ -1,0 +1,6 @@
+Browser debugging notes for InBecomingOne preview:
+
+- The rendered CTA anchor contains the expected utility class list, including `rounded-full`, `bg-stone-900`, `px-6`, and `text-white`.
+- The page reports multiple stylesheets loaded, but a browser-side search did not find generated utility rules such as `.bg-primary`.
+- This indicates the issue is not missing class names in JSX. Instead, Tailwind utility CSS appears not to be compiled or loaded correctly into the page stylesheet.
+- Next debugging focus: inspect the client entry, CSS import chain, and build configuration to determine why Tailwind utilities are absent at runtime.
