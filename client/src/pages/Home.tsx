@@ -52,24 +52,38 @@ const serviceCards = [
 const testimonials = [
   {
     image:
-      "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=80",
+      "https://d2xsxph8kpxj0f.cloudfront.net/310519663558128062/aNvkEWAdtA8bB9nP3QcEVE/couple-1-dallas_63ad1b7f.jpg",
     quote:
-      "Their guidance helped us slow down, listen with compassion, and rebuild habits that strengthened our connection at home and in every other part of life.",
-    names: "Preview testimonial layout",
+      "James and Lawanda helped us reconnect after years of drifting apart. Their practical wisdom and genuine care transformed how we communicate and prioritize our marriage.",
+    names: "Marcus & Jennifer — Dallas, Texas",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=900&q=80",
+      "https://d2xsxph8kpxj0f.cloudfront.net/310519663558128062/aNvkEWAdtA8bB9nP3QcEVE/couple-2-austin_f8d6d810.jpg",
     quote:
-      "James and Lawanda brought warmth, wisdom, and practical direction. We left feeling re-centered, hopeful, and far more intentional in our marriage.",
-    names: "Preview testimonial layout",
+      "Their coaching gave us tools we actually use every day. We felt heard, understood, and equipped to build the marriage we both wanted.",
+    names: "David & Sarah — Austin, Texas",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1516589091380-5d8e87df6999?auto=format&fit=crop&w=900&q=80",
+      "https://d2xsxph8kpxj0f.cloudfront.net/310519663558128062/aNvkEWAdtA8bB9nP3QcEVE/couple-3-arkansas_1b2989d5.jpg",
     quote:
-      "Their message resonated with our audience because it was both aspirational and actionable. It spoke to marriage, leadership, and legacy at the same time.",
-    names: "Preview testimonial layout",
+      "What struck us most was their authenticity. James and Lawanda don't just teach about marriage—they live it. That integrity made all the difference.",
+    names: "Robert & Michelle — Arkansas",
+  },
+  {
+    image:
+      "https://d2xsxph8kpxj0f.cloudfront.net/310519663558128062/aNvkEWAdtA8bB9nP3QcEVE/couple-4-california_8f766b91.jpg",
+    quote:
+      "As entrepreneurs, we were neglecting our marriage. Their workshop reminded us that the strongest business starts with the strongest partnership at home.",
+    names: "James & Amanda — California",
+  },
+  {
+    image:
+      "https://d2xsxph8kpxj0f.cloudfront.net/310519663558128062/aNvkEWAdtA8bB9nP3QcEVE/couple-5-nc_883eb9d1.jpg",
+    quote:
+      "We came in skeptical. We left transformed. Their message about intentional living and faith-centered partnership spoke directly to where we needed to grow.",
+    names: "Christopher & Lisa — North Carolina",
   },
 ];
 

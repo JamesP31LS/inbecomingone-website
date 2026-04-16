@@ -6,7 +6,8 @@
 - [x] Add an about section introducing James and Lawanda Jones as entrepreneurs, builders, investors, and authors committed to helping couples build lasting marriages.
 - [x] Add a coaching and speaking section describing services for couples and organizations.
 - [x] Create a giveaway section for the FamilyLife Weekend to Remember retreat with the exact entry link https://lnkd.in/gV9mSgnX, a QR code, and a disclaimer that giveaways are not always active.
-- [ ] Add a testimonials section with approved photos and quotes from couples helped by James and Lawanda.
+- [x] Add a testimonials section with approved photos and quotes from couples helped by James and Lawanda.
+- [ ] Add a Books & Publications section with cover images and purchase links (awaiting book details from user)
 - [x] Add a booking section for speaking engagements and coaching sessions.
 - [x] Implement a real contact form that sends inquiries to inbecomingone@gmail.com and triggers an owner notification for each submission.
 - [x] Add social media links for @InBecomingOne on Instagram and YouTube.
